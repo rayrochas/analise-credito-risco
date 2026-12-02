@@ -48,7 +48,7 @@ analise-credito-risco/
 └── requirements.txt
 ```
 
-Aprendizados
+Aprendizado
 
 O projeto está sendo desenvolvido como parte da construção do meu portfólio em Ciência de Dados, com foco no desenvolvimento de habilidades em análise exploratória, manipulação de dados, identificação de padrões e Machine Learning.
 
